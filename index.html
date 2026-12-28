@@ -6,18 +6,31 @@
 <meta name="format-detection" content="telephone=no,address=no,email=no">
 <meta name="referrer" content="no-referrer">
 <title>何国庆与彭永香的婚礼</title>
-<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="2027 年 1 月 5 日，想邀请你来见证我们的婚礼！">
+<meta property="og:title" content="何国庆与彭永香的婚礼">
+<meta property="og:description" content="2027 年 1 月 5 日，想邀请你来见证我们的婚礼！">
+<meta property="og:image" content="https://cha-wei.github.io/lake-letter/assets/share.jpg">
+<meta property="og:url" content="https://cha-wei.github.io/lake-letter/">
+<link rel="canonical" href="https://cha-wei.github.io/lake-letter/">
+<link rel="image_src" href="https://cha-wei.github.io/lake-letter/assets/share.jpg">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:title" content="何国庆 &amp; 彭永香 | 我们结婚啦">
-<meta property="og:description" content="2027 年 1 月 5 日，想邀请你来见证我们的婚礼！">
-<meta property="og:url" content="https://cha-wei.github.io/lake-letter/">
-<meta property="og:image" content="https://cha-wei.github.io/lake-letter/assets/share.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:alt" content="何国庆与彭永香的湖边合影">
 <meta property="og:image:width" content="392">
 <meta property="og:image:height" content="392">
+<meta name="robots" content="noindex,nofollow,noarchive">
 <script>
+// Keep old preview QR codes working without sharing their build identifiers.
+try{
+ const here=new URL(location.href)
+ if(here.origin+here.pathname===document.querySelector('link[rel=canonical]').href&&
+    /^[a-f0-9]{7,40}$/i.test(here.searchParams.get('v')||'')){
+  here.searchParams.delete('v')
+  history.replaceState(history.state,'',here.href)
+ }
+}catch(e){}
+
 const musicBoot=(()=>{
  const sound=document.createElement('audio')
  sound.id='score'
@@ -78,7 +91,6 @@ const musicBoot=(()=>{
 
 <link rel="preload" href="assets/m01.avif" type="image/avif" as="image" fetchpriority="high">
 <link rel="preload" href="assets/type02.woff2" as="font" type="font/woff2" crossorigin>
-<meta name="description" content="山水见证了我们的爱情，而我们的婚礼，想邀请你来见证。2027年1月5日，云南省楚雄州大姚县三岔河镇路指碑村。">
 <style>
 @font-face{font-family:Song;font-style:normal;font-weight:500;font-display:swap;src:url(assets/font01.woff2) format("woff2")}
 @font-face{font-family:Letter;font-style:normal;font-weight:400;font-display:swap;src:url(assets/type02.woff2) format("woff2")}
@@ -246,6 +258,7 @@ body{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidd
 
 </head>
 <body>
+<div hidden aria-hidden="true"><img loading="lazy" fetchpriority="low" width="392" height="392" src="https://cha-wei.github.io/lake-letter/assets/share.jpg" alt=""></div>
 <script>
 document.body.appendChild(musicBoot.sound)
 musicBoot.checkBridge()
